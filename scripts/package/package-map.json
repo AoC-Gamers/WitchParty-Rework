@@ -212,7 +212,6 @@
   ],
   "external_exec": [
     "confogl_personalize.cfg",
-    "confogl_rates.cfg",
-    "cvar_tracking.cfg"
+    "confogl_rates.cfg"
   ]
 }
